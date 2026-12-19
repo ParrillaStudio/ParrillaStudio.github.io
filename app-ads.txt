@@ -1,2 +1,1 @@
-# Platzhalter: AdMob-Publisher-ID in docs/legal-data.json (admob_publisher_id) eintragen und tools/make_site.py neu ausführen.
-# Danach steht hier z. B.: google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-3119182751595390, DIRECT, f08c47fec0942fa0
